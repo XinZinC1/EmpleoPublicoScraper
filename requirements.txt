@@ -1,0 +1,6 @@
+customtkinter
+requests
+beautifulsoup4
+pandas
+openpyxl
+playwright

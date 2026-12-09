@@ -1,0 +1,25 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Datos temporales
+data/raw/*
+data/output/*
+logs/*
+
+# Ejecutables
+build/
+dist/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
